@@ -1,6 +1,11 @@
 ## 0.2-alpha.1
 
-Current in dev version,
+Current version (WIP).
+
+* Modularized project structure
+  * Vortex
+  * Vortex.Saturn
+    * Vortex.Saturn.Providers
 
 ## 0.1.1
 
