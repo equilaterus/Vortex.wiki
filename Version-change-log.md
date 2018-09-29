@@ -6,6 +6,7 @@ Current version (WIP).
   * Vortex
   * Vortex.Saturn
     * Vortex.Saturn.Providers
+* Multiple fixes and improvements.
 
 ## 0.1.1
 
