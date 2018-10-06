@@ -18,6 +18,8 @@
 
 6. Go to https://github.com/equilaterus/Vortex and click on **Clone or download** > **Open in Visual Studio**.
 
+![Clone and open VS Github](https://equilaterus.github.io/wikilaterus/assets/img/clone/open-vs.JPG)
+
 7. Follow the instructions and you will have Vortex cloned and ready to use on your local machine.
 
 ## VS Code (Any OS)
@@ -30,7 +32,7 @@
     [vscode-solution-explorer](https://marketplace.visualstudio.com/items?itemName=fernandoescolar.vscode-solution-explorer)
     [.NET Core Test Explorer](https://marketplace.visualstudio.com/items?itemName=formulahendry.dotnet-test-explorer)
 
-3. Download and install [Github Dektop App](https://desktop.github.com/). 
+3. Download and install [Github Desktop App](https://desktop.github.com/). 
 
   * **Note:** On **Linux**, maybe you wanna try to download it from here (https://aur.archlinux.org/packages/github-desktop/) or you also can use any git command line application (use this [guide](https://help.github.com/articles/cloning-a-repository/) and do not follow next steps from this one).
 
@@ -42,7 +44,11 @@
 
 7. Follow the instructions and you will have Vortex cloned and ready to use on your local machine.
 
+![Clone Github](https://equilaterus.github.io/wikilaterus/assets/img/clone/clone-github.JPG)
+
 8. By clicking on the left side just in your repository name, you will open a left navbar where you can do a right click on **Vortex > Open in VSCode**.
+
+![Open VSCode](https://equilaterus.github.io/wikilaterus/assets/img/clone/open-vscode.JPG)
 
 
 
