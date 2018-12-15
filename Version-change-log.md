@@ -8,6 +8,7 @@ Current version (WIP).
     * Vortex.Saturn.Providers
 * Most components fully refactored.
 * Multiple fixes and improvements.
+* Added missing test cases into testing strategy.
 
 ## 0.1.1
 
