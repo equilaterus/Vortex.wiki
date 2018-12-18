@@ -1,6 +1,10 @@
+## 0.3-alpha.1
+
+Vortex is becoming Functional!
+
 ## 0.2-alpha.1
 
-Current version (WIP).
+Cancelled release.
 
 * Modularized project structure
   * Vortex
