@@ -1,6 +1,10 @@
-## 0.3-alpha.1
+## 0.3.1-alpha
 
 Vortex is becoming Functional!
+
+* Added a Monadic Framework.
+* Appveyor CI and CD.
+* Nuget.org release.
 
 ## 0.2-alpha.1
 
