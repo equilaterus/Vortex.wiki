@@ -1,3 +1,5 @@
+![](https://scontent.feoh3-1.fna.fbcdn.net/v/t1.0-9/62191031_2227031454048236_8097468144282501120_o.png?_nc_cat=109&_nc_eui2=AeHdcyyZ4t8EALc9iHk1ogroJHXWTGUpIalFbXUJ2MTKjHIH-5F3fouqQmIKTIZlEGFzHVQuY05sy2wsD4L0VFh4YaCREjZiCT3uslgK6H6PBw&_nc_ht=scontent.feoh3-1.fna&oh=e17a41ca112a689a405705700fb67540&oe=5D940E73)
+
 > With a monadic architecture your applications are going to have a pure business logic that allows you to write easy tests and do not depend of any other layer. 
 
 > Also, your side effects are going to be centralized. Instead of injecting the dependencies throughout your project, you just have to inject the behavior with the monads giving live the pure business logic interacting with the exterior world.
