@@ -1,3 +1,7 @@
+> With a monadic architecture your applications are going to have a pure business logic that allows you to write easy tests and do not depend of any other layer. 
+
+> Also, your side effects are going to be centralized. Instead of injecting the dependencies throughout your project, you just have to inject the behavior with the monads giving live the pure business logic interacting with the exterior world.
+
 ## Vortex purpose
 
 **Vortex** is a framework to handle modern development complexity using **functional programming** concepts and structures. Basically you can use it with any other .Net Core library as **Vortex** is completely agnostic to your .Net tech stack.
