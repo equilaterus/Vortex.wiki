@@ -10,4 +10,9 @@
   * Controllers is the only point where you should use Dependency Injection to receive things like *Repositories*, *Automapper* or any other component with [Side-Effects](https://en.wikipedia.org/wiki/Side_effect_(computer_science))
   * We encourage you to use a Global Error handling, in that way you can set-up a common error code *framework* to interact with client application instead of using special cases for each endpoint of your API.
 
+By following those rules you will have:
+
+1. A testable business logic that doesn't depend on any other component ([test example](https://github.com/equilaterus/VortexSamples.ConcurrentOrdering/blob/master/test/ConcurrentOrdering.Domain.Tests/OrderBehaviorTest.cs)).
+
+2. A centralized point that receives Dependency Injected components and executes them in a more controlled way than spread them throughout the project.
 
