@@ -1,3 +1,7 @@
+## 0.3.2
+
+* Added *Maybe* for bool.
+
 ## 0.3.1-alpha
 
 Vortex is becoming Functional!
