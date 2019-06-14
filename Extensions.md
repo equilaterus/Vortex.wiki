@@ -12,6 +12,12 @@ using Equilaterus.Vortex.AutoMapper.Extensions;
 var maybeResult = IMapper.MaybeMap<DestinationType>(sourceEntity);
 ```
 
+### Real world example
+
+In our Sample Project ConcurrentOrdering we used MaybeMap in [this controller](https://github.com/equilaterus/VortexSamples.ConcurrentOrdering/blob/master/src/ConcurrentOrdering.Web/Controllers/Api/ProductController.cs), seamlessly integrating *AutoMapper* in a method written with **Vortex**.
+
+### Links
+
 * [Github Repo](https://github.com/equilaterus/Vortex.AutoMapper.Extensions)
 * [Nuget.org Release](https://www.nuget.org/packages/Equilaterus.Vortex.AutoMapper.Extensions/)
 
