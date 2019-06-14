@@ -26,4 +26,20 @@ using Equilaterus.Vortex.Helpers;
 // Returns Maybe<YourObjectType>
 var str = "Vortex Rocks!"
 var maybeString = str.AsMaybe();
+// Returns "Vortex Rocks!"
+var result = maybeString.Match(s => s, string.Empty); 
+
+// It works even with nulls
+var str = null
+var maybeString = str.AsMaybe();
+ // Returns string.Empty
+var result = maybeString.Match(s => s, string.Empty);
+
+// It works even with nulls
+var str = null
+// Throws an exception! Maybe could not be null.
+var maybeString = new Maybe(str); 
+// To manually create an Empty Maybe you should call
+// the default Maybe constructor
+var emptyMaybe = new Maybe();
 ```
