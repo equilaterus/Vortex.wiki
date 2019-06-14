@@ -2,7 +2,7 @@ You can easily integrate **Vortex** with any .Net library, but we have some exte
 
 ## Vortex AutoMapper Extensions
 
-Extension methods for *IMapper* that returns maped data wrapped directly into a *Vortex's Monad/Functor* **Maybe**.
+Extension methods for *IMapper* that returns mapped data wrapped directly into a *Vortex's Monad/Functor* **Maybe**.
 
 ```csharp
 using Equilaterus.Vortex.AutoMapper.Extensions;
@@ -22,6 +22,8 @@ In our Sample Project ConcurrentOrdering we used MaybeMap in [this controller](h
 * [Nuget.org Release](https://www.nuget.org/packages/Equilaterus.Vortex.AutoMapper.Extensions/)
 
 ## Any other .Net type
+
+### Objects
 
 We've included extended methods to wrap any object into a **Vortex** **Maybe**.
 
@@ -50,5 +52,33 @@ var maybeString = str.AsMaybe();
 
 // Returns ""
 var result = maybeString.Match(s => s, string.Empty); 
+```
 
+### Primitive types
+
+For Nullable types (for example int?, bool?, float?, double?, etc) you can use the AsMaybe extension:
+
+```csharp
+using Equilaterus.Vortex.Helpers;
+...
+
+// Returns Maybe<int?>
+int? number = 12;
+var maybeInt = number .AsMaybe();
+
+// Returns 12
+var result = maybeString.Match(n => n, -1); 
+```
+
+For non-nullable types (as int, bool, float, double, etc) you'll only need to instantiate a new Maybe:
+
+```csharp
+using Equilaterus.Vortex;
+...
+
+// Returns Maybe<int>
+var maybeInt = new Maybe(10);
+
+// Returns 10
+var result = maybeString.Match(n => n, 0); 
 ```
