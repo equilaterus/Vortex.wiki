@@ -64,7 +64,7 @@ using Equilaterus.Vortex.Helpers;
 
 // Returns Maybe<int?>
 int? number = 12;
-var maybeInt = number .AsMaybe();
+var maybeInt = number.AsMaybe();
 
 // Returns 12
 var result = maybeString.Match(n => n, -1); 
