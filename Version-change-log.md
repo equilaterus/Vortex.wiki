@@ -1,3 +1,7 @@
+## 0.3.3
+
+* Added extensions for object (AsMaybe). More info [here](https://github.com/equilaterus/Vortex/wiki/Extensions#any-other-net-type).
+
 ## 0.3.2
 
 * Added *Maybe* for bool.
