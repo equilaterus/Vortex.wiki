@@ -1,4 +1,4 @@
-![](https://scontent.feoh3-1.fna.fbcdn.net/v/t1.0-9/62191031_2227031454048236_8097468144282501120_o.png?_nc_cat=109&_nc_eui2=AeHdcyyZ4t8EALc9iHk1ogroJHXWTGUpIalFbXUJ2MTKjHIH-5F3fouqQmIKTIZlEGFzHVQuY05sy2wsD4L0VFh4YaCREjZiCT3uslgK6H6PBw&_nc_ht=scontent.feoh3-1.fna&oh=e17a41ca112a689a405705700fb67540&oe=5D940E73)
+![](https://scontent.feoh3-1.fna.fbcdn.net/v/t1.0-9/62360176_2234307496653965_6675081645655064576_o.png?_nc_cat=109&_nc_eui2=AeHZMj4IZM-yn47gl87UJ7FROR_XiYbde3-UiJbtjzPTiiX2s33cWSlNjcaW5mdQLxHybRekqczmzImuvyspai1NX55lvGJBn-HROlHLXCo3sQ&_nc_ohc=IsnDUDl746UAQmIHQT267F3cRhTJZK8zAFeyEAVpQuKHdpMmkXWCyYyEQ&_nc_ht=scontent.feoh3-1.fna&oh=13be5a2a375fbebce618303ad5f6ddf3&oe=5E4191DD)
 
 > With a monadic architecture your applications are going to have a pure business logic that allows you to write easy tests and do not depend of any other layer. 
 
