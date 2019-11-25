@@ -32,7 +32,7 @@ using Equilaterus.Vortex.Helpers;
 ...
 
 // Returns Maybe<YourObjectType>
-var str = "Vortex Rocks!"
+var str = "Vortex Rocks!";
 var maybeString = str.AsMaybe();
 
 // Returns "Vortex Rocks!"
