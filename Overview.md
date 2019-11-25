@@ -13,7 +13,7 @@
 * Your business logic should be static and built with [Pure Functions](https://en.wikipedia.org/wiki/Pure_function). Here is [an example](https://github.com/equilaterus/VortexSamples.ConcurrentOrdering/blob/master/src/ConcurrentOrdering.Domain/Behaviors/OrderBehavior.cs).
 
 * Your controllers should be built with **Vortex Monands** -[here is an example](https://github.com/equilaterus/VortexSamples.ConcurrentOrdering/blob/master/src/ConcurrentOrdering.Web/Controllers/Api/OrderController.cs).
-  * Controllers is the only point where you should use Dependency Injection to receive things like *Repositories*, *Automapper* or any other component with [Side-Effects](https://en.wikipedia.org/wiki/Side_effect_(computer_science))
+  * Controllers are the oint where you should use Dependency Injection to receive things like *Repositories*, *Automapper* or any other component with [Side-Effects](https://en.wikipedia.org/wiki/Side_effect_(computer_science))
   * We encourage you to use a Global Error handling, in that way you can set-up a common error code *framework* to interact with client application instead of using special cases for each endpoint of your API.
 
 By following those rules you will have:
